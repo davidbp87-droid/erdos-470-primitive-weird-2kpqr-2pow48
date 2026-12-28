@@ -1,0 +1,44 @@
+k=1 cand_k=18 cand=18 terms=2 elapsed=0.0s
+k=2 cand_k=182 cand=200 terms=9 elapsed=0.0s
+k=3 cand_k=3980 cand=4180 terms=21 elapsed=0.0s
+k=4 cand_k=18682 cand=22862 terms=39 elapsed=0.1s
+k=5 cand_k=212352 cand=235214 terms=80 elapsed=0.4s
+k=6 cand_k=2726928 cand=2962142 terms=209 elapsed=2.8s
+k=7 cand_k=33760600 cand=36722742 terms=342 elapsed=28.6s
+k=8 cand_k=40862995 cand=77585737 terms=378 elapsed=70.0s
+DONE X=281474976710656 cand=77585737 greedy_ok=71068033 interval_ok=0 rand_ok=6517325 exact_tested=379 exact_semi=1 weird_nonprim=0 terms=378 elapsed=70.0s
+k=9 cand_k=82094438 cand=82094438 terms=22 elapsed=102.5s
+DONE X=281474976710656 cand=82094438 greedy_ok=65457126 interval_ok=0 rand_ok=16637290 exact_tested=22 exact_semi=0 weird_nonprim=0 terms=22 elapsed=102.5s
+k=10 cand_k=52253412 cand=52253412 terms=3 elapsed=81.1s
+k=11 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=12 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=13 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=14 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=15 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=16 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=17 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=18 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=19 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=20 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=21 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=22 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=23 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=24 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=25 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=26 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=27 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=28 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=29 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=30 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=31 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=32 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=33 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=34 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=35 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=36 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=37 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=38 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=39 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=40 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+k=41 cand_k=0 cand=52253412 terms=3 elapsed=81.2s
+DONE X=281474976710656 cand=52253412 greedy_ok=36556999 interval_ok=0 rand_ok=15696410 exact_tested=3 exact_semi=0 weird_nonprim=0 terms=3 elapsed=81.2s
